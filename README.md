@@ -48,6 +48,7 @@ Two separate threshold values are used to prevent frequent switching of the stre
 | Streetlight LED | PB3 | Digital Output |
 | USART2 TX | PA2 | Serial Data Transmission |
 | USART2 RX | PA15 | Serial Data Reception |
+<img width="1042" height="605" alt="WhatsApp Image 2026-12-12 at 8 41 37 AM" src="https://github.com/user-attachments/assets/d596f648-5954-430d-bf90-7f01317c0b5a" />
 
 ---
 
